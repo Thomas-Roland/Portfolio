@@ -1,19 +1,44 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Thomas Roland</title>
+    <title>Thomas Roland – Créateur de contenus visuels : photo, vidéo, animation</title>
+    <meta name="description" content="Portfolio de Thomas Roland, créateur de contenus visuels à Béziers : photographie, vidéo, animation et communication digitale.">
+    <meta name="theme-color" content="#000000">
     <link rel="icon" href="assets/thomas_roland_favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/style.css">
 </head>
 
 <body>
-    <header>
-        <nav class="container">
-            <div class="logo">T-R PRO</div>
-            <ul class="nav-links">
+    <a class="skip-link" href="#main">Aller au contenu</a>
+
+    <!-- Icônes -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.2" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+        <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></symbol>
+        <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+        <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.8 0-1.2-1-1.5-1-2.7 0-1 .8-1.5 1.8-1.5H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7.8" cy="11" r="1.1" fill="currentColor"/><circle cx="10.5" cy="7.4" r="1.1" fill="currentColor"/><circle cx="15" cy="7.8" r="1.1" fill="currentColor"/></symbol>
+        <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-8-4.8-8-11A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5c0 6.2-8 11-8 11z" fill="currentColor"/></symbol>
+        <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+        <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.7 1.8-1.7h1.5V3.4S15.5 3.2 14.3 3.2c-2.6 0-4.1 1.5-4.1 4.2v2.4H7.5V13h2.7v8z" fill="currentColor"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M5 9.5h3V19H5zM6.5 5a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10.5 9.5h2.9v1.3c.5-.9 1.6-1.6 3.1-1.6 3 0 3.5 2 3.5 4.4V19h-3v-4.7c0-1.1 0-2.5-1.6-2.5s-1.8 1.2-1.8 2.4V19h-3z" fill="currentColor"/></symbol>
+    </svg>
+
+    <header class="site-header" id="header">
+        <nav class="nav container" aria-label="Navigation principale">
+            <a class="logo" href="#home" aria-label="T-R PRO – accueil">
+                <span>T-R PRO</span>
+            </a>
+
+            <ul class="nav__links" id="nav-links">
                 <li><a href="#home">Accueil</a></li>
                 <li><a href="#about">À propos</a></li>
                 <li><a href="#parcours">Parcours</a></li>
@@ -21,436 +46,508 @@
                 <li><a href="#projects">Projets</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="menu-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+
+            <a class="btn btn--sm nav__cta" href="#contact">
+                <span>Me contacter</span>
+                <span class="btn__icon"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span>
+            </button>
         </nav>
     </header>
 
-    <section id="home" class="hero">
-        <div class="hero-bg"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h1>CRÉATEUR de vos rêves</h1>
-                <p class="subtitle">Communication • Photo • Vidéo • Animation</p>
-                <p class="description">
-                    Spécialisé dans la création de contenu visuel percutant, photos, vidéos et d'animation. 
-                    Je transforme vos idées en expériences visuelles mémorables qui captivent votre audience.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="cta-button primary">Créons ensemble</a>
-                    <a href="#projects" class="cta-button secondary">Voir mes projets</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <main id="main">
 
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">À PROPOS</h2>
-            <div class="about-content animate-on-scroll">
-                <div class="about-image">
-                    <img src="assets/aa.webp" alt="Thomas Roland - Créateur visuel" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                    <div class="placeholder-content" style="display: none;">
-                        <div class="placeholder-icon">📸</div>
-                        <span>CRÉATIF</span>
+        <!-- ========== ACCUEIL ========== -->
+        <section id="home" class="hero">
+            <span class="hero__ghost" aria-hidden="true">Créateur</span>
+
+            <div class="hero__collage" aria-hidden="true">
+                <div class="collage">
+                    <div class="collage__col">
+                        <div class="roll">
+                            <div class="set"><img src="assets/P2.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/affiche.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P3.webp" alt="" width="1080" height="1350" onerror="this.remove()"></div>
+                            <div class="set set--clone set--a" aria-hidden="true"><img src="assets/P2.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/affiche.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P3.webp" alt="" width="1080" height="1350" onerror="this.remove()"></div>
+                            <div class="set set--clone set--b" aria-hidden="true"><img src="assets/P2.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/affiche.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P3.webp" alt="" width="1080" height="1350" onerror="this.remove()"></div>
+                            <div class="set set--clone set--c" aria-hidden="true"><img src="assets/P2.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/affiche.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P3.webp" alt="" width="1080" height="1350" onerror="this.remove()"></div>
+                        </div>
+                    </div>
+                    <div class="collage__col">
+                        <div class="roll roll--up">
+                            <div class="set"><img src="assets/noel.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P5.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P6.webp" alt="" width="1080" height="1350" onerror="this.remove()"></div>
+                            <div class="set set--clone set--a" aria-hidden="true"><img src="assets/noel.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P5.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P6.webp" alt="" width="1080" height="1350" onerror="this.remove()"></div>
+                            <div class="set set--clone set--c" aria-hidden="true"><img src="assets/noel.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P5.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P6.webp" alt="" width="1080" height="1350" onerror="this.remove()"></div>
+                            <div class="set set--clone set--d" aria-hidden="true"><img src="assets/noel.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P5.webp" alt="" width="1080" height="1350" onerror="this.remove()"><img src="assets/P6.webp" alt="" width="1080" height="1350" onerror="this.remove()"></div>
+                        </div>
                     </div>
                 </div>
-                <div class="about-text">
-                    <h3>Créateur passionné</h3>
+            </div>
+
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <p class="hero__sub">Communication • Photo • Vidéo • Animation</p>
+                    <h1 class="hero__title">
+                        <span class="line">Créateur</span>
+                        <span class="line">de vos <em>rêves</em></span>
+                    </h1>
+                    <p class="hero__text">
+                        Spécialisé dans la création de contenu visuel percutant : photos, vidéos et animation.
+                        Je transforme vos idées en expériences visuelles mémorables qui captivent votre audience.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn" href="#contact">
+                            <span>Créons ensemble</span>
+                            <span class="btn__icon"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                        </a>
+                        <a class="link-arrow" href="#projects">
+                            <span>Voir mes projets</span>
+                            <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CHIFFRES + PHRASE D'ACCROCHE ========== -->
+        <section class="numbers">
+            <div class="container">
+                <div class="numbers__head">
+                    <span class="numbers__ghost" aria-hidden="true">30+</span>
+                    <p class="statement" data-reveal-words>
+                        Mon approche créative allie technique professionnelle et émotion pour donner vie à vos idées
+                        et créer des expériences visuelles qui marquent durablement les esprits.
+                    </p>
+                </div>
+
+                <dl class="stats">
+                    <div class="stat">
+                        <dd>30+</dd>
+                        <dt>Projets réalisés</dt>
+                    </div>
+                    <div class="stat">
+                        <dd>3</dd>
+                        <dt>Années d'expérience</dt>
+                    </div>
+                    <div class="stat">
+                        <dd>100%</dd>
+                        <dt>Satisfaction client</dt>
+                    </div>
+                </dl>
+            </div>
+
+            <!-- Bande d'aperçus qui défile -->
+            <div class="strip" aria-hidden="true">
+                <div class="strip__track">
+                    <img src="assets/P1.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P2.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/affiche.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P3.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P4.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/match.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P5.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P6.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/noel.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P7.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P8.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P9.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <!-- copie pour la boucle -->
+                    <img src="assets/P1.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P2.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/affiche.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P3.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P4.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/match.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P5.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P6.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/noel.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P7.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P8.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                    <img src="assets/P9.webp" alt="" width="1080" height="1350" loading="lazy" onerror="this.remove()">
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== À PROPOS ========== -->
+        <section id="about" class="section">
+            <div class="container split">
+                <div class="split__text">
+                    <h2 class="section-title">À propos</h2>
+                    <h3 class="split__lead">Créateur passionné</h3>
                     <p>Avec plusieurs années d'expérience dans la communication visuelle, je me spécialise dans la création de contenus qui racontent des histoires authentiques et captivantes.</p>
                     <p>De la photographie à l'animation de logos, en passant par la vidéo, chaque projet est une opportunité de créer quelque chose d'unique et d'impactant qui reflète votre vision.</p>
-                    <p>Mon approche créative allie technique professionnelle et émotion pour donner vie à vos idées et créer des expériences visuelles qui marquent durablement les esprits.</p>
-                    <div class="stats">
-                        <div class="stat">
-                            <span class="stat-number">30+</span>
-                            <span class="stat-label">Projets réalisés</span>
+                    <ul class="ticks">
+                        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Photographie</li>
+                        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Vidéo</li>
+                        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Animation de logos</li>
+                        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Communication visuelle</li>
+                    </ul>
+                    <a class="btn" href="#projects">
+                        <span>Voir mes projets</span>
+                        <span class="btn__icon"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                    </a>
+                </div>
+
+                <figure class="split__image">
+                    <img src="assets/aa.webp" alt="Thomas Roland, créateur visuel" loading="lazy"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="split__placeholder" style="display:none">Thomas Roland</div>
+                </figure>
+            </div>
+        </section>
+
+        <!-- ========== PARCOURS ========== -->
+        <section id="parcours" class="section">
+            <div class="container">
+                <h2 class="section-title">Parcours</h2>
+                <ol class="timeline">
+                    <li class="timeline__item">
+                        <span class="timeline__date">2025</span>
+                        <div>
+                            <h3>Master DEDI – Design d'interface</h3>
+                            <p>Alternance à l'AS Béziers Football — en cours.</p>
                         </div>
-                        <div class="stat">
-                            <span class="stat-number">3</span>
-                            <span class="stat-label">Années d'expérience</span>
+                    </li>
+                    <li class="timeline__item">
+                        <span class="timeline__date">2023</span>
+                        <div>
+                            <h3>Bachelor universitaire de technologie Métiers du multimédia et de l'internet</h3>
+                            <p>IUT de Béziers — diplôme validé.</p>
                         </div>
-                        <div class="stat">
-                            <span class="stat-number">100%</span>
-                            <span class="stat-label">Satisfaction client</span>
+                    </li>
+                    <li class="timeline__item">
+                        <span class="timeline__date">2023</span>
+                        <div>
+                            <h3>Licence Information-Communication</h3>
+                            <p>Université de Béziers — validation de la première année.</p>
                         </div>
-                    </div>
+                    </li>
+                    <li class="timeline__item">
+                        <span class="timeline__date">2022</span>
+                        <div>
+                            <h3>Baccalauréat Sciences et technologies du management et de la gestion</h3>
+                            <p>Lycée Marc Bloch de Sérignan — mention Bien.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ========== SERVICES ========== -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Services</h2>
+                <div class="services">
+                    <article class="service">
+                        <span class="service__icon"><svg aria-hidden="true"><use href="#i-camera"/></svg></span>
+                        <h3>Photographie</h3>
+                        <p>Portrait, produit, événementiel, architecture avec un style unique et créatif.</p>
+                        <ul class="chips"><li>Canon EOS</li><li>Lightroom</li><li>Photoshop</li></ul>
+                    </article>
+                    <article class="service is-featured">
+                        <span class="service__icon"><svg aria-hidden="true"><use href="#i-film"/></svg></span>
+                        <h3>Vidéo</h3>
+                        <p>Clip, publicité, documentaire, montage professionnel et storytelling.</p>
+                        <ul class="chips"><li>Premiere Pro</li><li>After Effects</li><li>DaVinci Resolve</li></ul>
+                    </article>
+                    <article class="service">
+                        <span class="service__icon"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>
+                        <h3>Animation</h3>
+                        <p>Logo animé, motion design, animations 2D/3D percutantes.</p>
+                        <ul class="chips"><li>After Effects</li><li>Cinema 4D</li><li>Blender</li></ul>
+                    </article>
+                    <article class="service">
+                        <span class="service__icon"><svg aria-hidden="true"><use href="#i-palette"/></svg></span>
+                        <h3>Communication</h3>
+                        <p>Identité visuelle, branding, direction artistique complète.</p>
+                        <ul class="chips"><li>Illustrator</li><li>InDesign</li><li>Figma</li></ul>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="parcours" class="section">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">PARCOURS</h2>
-            <div class="timeline animate-on-scroll">
-                <div class="timeline-item">
-                    <span class="timeline-date">2025</span>
-                    <h3 class="timeline-title">Communty Manager de l'AS Béziers Football</h3>
-                    <p class="timeline-desc">AS Béziers — actuellement en fonction.</p>
-                </div>
-                <div class="timeline-item">
-                    <span class="timeline-date">2023</span>
-                    <h3 class="timeline-title">Bachelor universitaire de technologie Métiers du multimédia et de l'internet</h3>
-                    <p class="timeline-desc">IUT de Béziers — actuellement en troisième année.</p>
-                </div>
-                <div class="timeline-item">
-                    <span class="timeline-date">2023</span>
-                    <h3 class="timeline-title">Licence Information-Communication</h3>
-                    <p class="timeline-desc">Université de Béziers — validation de la première année.</p>
-                </div>
-                <div class="timeline-item">
-                    <span class="timeline-date">2022</span>
-                    <h3 class="timeline-title">Baccalauréat Sciences et technologies du management et de la gestion</h3>
-                    <p class="timeline-desc">Lycée Marc Bloch de Sérignan — mention Bien.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- ========== PROJETS ========== -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Projets</h2>
 
-    <section id="skills" class="section">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">SERVICES</h2>
-            <div class="skills-grid animate-on-scroll">
-                <div class="skill-card">
-                    <div class="skill-icon">📸</div>
-                    <h3>Photographie</h3>
-                    <p>Portrait, produit, événementiel, architecture avec un style unique et créatif</p>
-                    <div class="skill-tools">
-                        <span>Canon EOS</span>
-                        <span>Lightroom</span>
-                        <span>Photoshop</span>
-                    </div>
+                <div class="filters" role="group" aria-label="Filtrer les projets">
+                    <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Tout</button>
+                    <button class="filter" type="button" data-filter="video" aria-pressed="false">Vidéo</button>
+                    <button class="filter" type="button" data-filter="photo" aria-pressed="false">Photo</button>
+                    <button class="filter" type="button" data-filter="com" aria-pressed="false">Communication digitale</button>
                 </div>
-                <div class="skill-card">
-                    <div class="skill-icon">🎬</div>
-                    <h3>Vidéo</h3>
-                    <p>Clip, publicité, documentaire, montage professionnel et storytelling</p>
-                    <div class="skill-tools">
-                        <span>Premiere Pro</span>
-                        <span>After Effects</span>
-                        <span>DaVinci Resolve</span>
-                    </div>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">⚡</div>
-                    <h3>Animation</h3>
-                    <p>Logo animé, motion design, animations 2D/3D percutantes</p>
-                    <div class="skill-tools">
-                        <span>After Effects</span>
-                        <span>Cinema 4D</span>
-                        <span>Blender</span>
-                    </div>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">🎨</div>
-                    <h3>Communication</h3>
-                    <p>Identité visuelle, branding, direction artistique complète</p>
-                    <div class="skill-tools">
-                        <span>Illustrator</span>
-                        <span>InDesign</span>
-                        <span>Figma</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">Projets vidéo</h2>
-            <div class="projects-grid animate-on-scroll">
-                <div class="project-card">
-                    <a href="https://youtu.be/74mV19IGuis"><div class="project-card"><img src="assets/3.webp" alt="Photo 1" class="gallery-img"></div></a>
-                    <div class="project-content">
-                        <h3>Interview AS Béziers Football</h3>
-                        <p>Interview exclusive du coach Hugo Munoz et du capitaine Quentin Gau de l'AS Béziers Football, à la veille de l'ultime journée de Régional 1 face à Mende. Vidéo réalisée pour les réseaux sociaux du club.</p>
-                        <div class="project-tags">
-                            <span class="tag">Vidéo</span><span class="tag">Animation</span><span class="tag">Montage</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <a href="https://www.youtube.com/watch?v=bSz3Njw8LmE"><div class="project-card"><img src="assets/5.webp" alt="Photo 1" class="gallery-img"></div></a>
-                    <div class="project-content">
-                        <h3>Présentation de Pass Piscine et Spa</h3>
-                        <p>Pass Piscine et Spa, basée à Maureilhan (Hérault), est une entreprise spécialisée dans la construction, la rénovation et l'entretien de piscines et spas. Grâce à son savoir-faire local, elle propose des solutions sur mesure pour particuliers et professionnels.</p>
-                        <div class="project-tags">
-                            <span class="tag">Vidéo</span><span class="tag">Animation</span><span class="tag">Montage</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <a href="https://youtu.be/Wc_8hTukW6M?si=tY8ue0yUDguWM8WI"><div class="project-card"><img src="assets/2.webp" alt="Photo 1" class="gallery-img"></div></a>
-                    <div class="project-content">
-                        <h3>Retour en image sur le derby</h3>
-                        <p>Une vidéo qui permet de mettre en valeur mon association de supporters lors du match entre Béziers et Narbonne. Filmé par Owen Dorr et monté par moi-même.</p>
-                        <div class="project-tags">
-                            <span class="tag">Vidéo</span><span class="tag">Animation</span><span class="tag">Montage</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <a href="https://youtu.be/gSCJfdFo06I"><div class="project-card"><img src="assets/1.webp" alt="Photo 1" class="gallery-img"></div></a>
-                    <div class="project-content">
-                        <h3>Cabinet d'infirmiere Jean-Rostand</h3>
-                        <p>Réalisation d'une vidéo dans le cadre du marathon 2025 à l'IUT de Béziers afin de promouvoir le cabinet d'infirmière Jean-Rostand.</p>
-                        <div class="project-tags">
-                            <span class="tag">Vidéo</span><span class="tag">Animation</span><span class="tag">Montage</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <a href="https://youtu.be/ifz7W-RwX5c"><div class="project-card"><img src="assets/maxresdefault.webp" alt="Photo 1" class="gallery-img"></div></a>
-                    <div class="project-content">
-                        <h3>Nouveau Projet, Média Biterrois</h3>
-                        <p>Média Biterrois est un média indépendant que j'ai créé en 2020 où je parle du sport biterrois.</p>
-                        <div class="project-tags">
-                            <span class="tag">Vidéo</span><span class="tag">Archive</span><span class="tag">Animation</span><span class="tag">Montage</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <a href="https://www.youtube.com/watch?v=ksuZE1bTlA0"><div class="project-card"><img src="assets/6.webp" alt="Photo 1" class="gallery-img"></div></a>
-                    <div class="project-content">
-                        <h3>Archive d'AS Béziers vs FC Sète - D2 85/86</h3>
-                        <p>Vidéo dans mon projet d'archive qui retrace en image le match opposant Béziers à Sète pour la 13e journée de division 2 de la saison 85/86.</p>
-                        <div class="project-tags">
-                            <span class="tag">Vidéo</span><span class="tag">Archive</span><span class="tag">Animation</span><span class="tag">Montage</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects-photo" class="section">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">Projets photos</h2>
-            <h3>AS Béziers Football</h3>
-            <div class="projects-grid animate-on-scroll">
-                <div class="project-card"><img src="assets/8.webp" alt="Photo 1" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                <div class="project-card"><img src="assets/10.webp" alt="Photo 2" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                <div class="project-card"><img src="assets/77.webp" alt="Photo 3" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                <div class="project-card"><img src="assets/DSC00281.webp" alt="Photo 4" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                <div class="project-card"><img src="assets/DSC00287.webp" alt="Photo 5" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                <div class="project-card"><img src="assets/7.webp" alt="Photo 6" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                <div class="project-card"><img src="assets/DSC01473.webp" alt="Photo 4" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                <div class="project-card"><img src="assets/DSC01530.webp" alt="Photo 5" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                <div class="project-card"><img src="assets/DSC01537.webp" alt="Photo 6" class="gallery-img" onclick="openLightbox(this.src)"></div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects-communication" class="section">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">Projet communication digital</h2>
-            <div class="projects-grid animate-on-scroll">
-                <div class="project-card">
-                    <div class="project-card"><img src="assets/BA.webp" alt="Photo 1" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                    <div class="project-content">
-                        <h3>Visuel mercato des Béziers Angels</h3>
-                        <p>Afin de communiquer sur mon média indépendant, Média Biterrois, j'ai créé des visuels, notamment celui-ci pour annoncer la prolongation d'une joueuse.</p>
-                        <div class="project-tags">
-                            <span class="tag">Communication</span><span class="tag">Visuel</span><span class="tag">Photo</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card"><img src="assets/affiche_ASB.webp" alt="Photo 1" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                    <div class="project-content">
-                        <h3>Affiche de match pour l'AS Béziers Football</h3>
-                        <p>Pour la demi-finale du championnat des U17 Nationaux opposant Béziers à Strasbourg, j'ai réalisé une affiche de match afin de mettre en valeur l'événement, les sponsors et les deux clubs.</p>
-                        <div class="project-tags">
-                            <span class="tag">Communication</span><span class="tag">Visuel</span><span class="tag">Photo</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card"><img src="assets/logo.webp" alt="Photo 1" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                    <div class="project-content">
-                        <h3>Identité graphique pour le tournoi féminin de l'AS Béziers Football</h3>
-                        <p>J'ai conçu l'identité graphique du Tournoi de l'Ascension féminin organisé par l'AS Béziers Football, en m'appuyant sur les couleurs et les symboles emblématiques de l'événement.</p>
-                        <div class="project-tags">
-                            <span class="tag">Communication</span><span class="tag">Visuel</span><span class="tag">Photo</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card"><img src="assets/logo_média_1.webp" alt="Photo 1" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                    <div class="project-content">
-                        <h3>Identité graphique pour mon média indépendant, Média Biterrois</h3>
-                        <p>Média Biterrois est un média indépendant que j'ai créé en 2020 où je parle du sport biterrois.</p>
-                        <div class="project-tags">
-                            <span class="tag">Communication</span><span class="tag">Visuel</span><span class="tag">Photo</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card"><img src="assets/4.webp" alt="Photo 1" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                    <div class="project-content">
-                        <h3>Affiche de match pour mon association</h3>
-                        <p>Participant à la communication de mon association de supporters, j'ai été amené à créer des visuels, comme cette affiche de match.</p>
-                        <div class="project-tags">
-                            <span class="tag">Communication</span><span class="tag">Visuel</span><span class="tag">Photo</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card"><img src="assets/chien.webp" alt="Photo 1" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                    <div class="project-content">
-                        <h3>Projet de Morphing</h3>
-                        <p>Dans le cadre du premier projet dans la matière numéro R1.08 Production Graphique, en BUT MMI à Béziers. Nous devions réaliser un morphing avec des animaux.</p>
-                        <div class="project-tags">
-                            <span class="tag">Communication</span><span class="tag">Visuel</span><span class="tag">Photo</span><span class="tag">Morphing</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card"><img src="assets/halloween.webp" alt="Photo 1" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                    <div class="project-content">
-                        <h3>Affiche pour Halloween</h3>
-                        <p>Dans le cadre de ma recherche d'alternance pour l'année prochaine, j'ai eu l'occasion de réaliser une affiche teste pour le trampoline park de Béziers. J'ai donc pu avoir un avant-goût sur les conditions de travail en entreprise.</p>
-                        <div class="project-tags">
-                            <span class="tag">Communication</span><span class="tag">Visuel</span><span class="tag">Photo</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card"><img src="assets/ASBH.webp" alt="Photo 1" class="gallery-img" onclick="openLightbox(this.src)"></div>
-                    <div class="project-content">
-                        <h3>Affiche vectorisée</h3>
-                        <p>Affiche créée dans le cadre d'un projet dans la matière R1.09, Culture Artistique. La consigne était de concevoir une affiche vectorisée basée sur des photos de la ville de Béziers. Tous en suivant une direction artistique.</p>
-                        <div class="project-tags">
-                            <span class="tag">Communication</span><span class="tag">Visuel</span><span class="tag">Photo</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="documents" class="section">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">Documents</h2>
-            <div class="projects-grid animate-on-scroll">
-                <h3>CV Thomas Roland 2025</h3>
-                <div class="project-tags">
-                    <a href="assets/cv_thomas_roland_2025.pdf" download class="tag">Téléchargement CV</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section">
-        <div class="container">
-            <h2 class="section-title animate-on-scroll">CONTACT</h2>
-            <div class="contact-content animate-on-scroll">
-                <div class="contact-info">
-                    <h3>Discutons de votre projet créatif</h3>
-                    <p class="contact-description">
-                        Prêt à donner vie à vos idées ? Contactez-moi pour échanger sur votre projet et créer ensemble quelque chose d'exceptionnel.
-                    </p>
-                    <div class="contact-items">
-                        <div class="contact-item">
-                            <div class="contact-details">
-                                <span class="contact-label">Email</span>
-                                <a href="mailto:thomasroland1233@gmail.com">thomasroland1233@gmail.com</a>
+                <!-- Vidéo -->
+                <div class="group" id="projects-video" data-group="video">
+                    <h3 class="group__title">Projets vidéo</h3>
+                    <div class="cards cards--2">
+                        <article class="card">
+                            <a class="card__media card__media--video" href="https://youtu.be/74mV19IGuis" target="_blank" rel="noopener" aria-label="Regarder : Interview AS Béziers Football">
+                                <img src="assets/3.webp" alt="Interview AS Béziers Football" loading="lazy">
+                                <span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span>
+                            </a>
+                            <div class="card__bar">
+                                <span class="card__label">Vidéo <b>01</b></span>
+                                <a class="pill" href="https://youtu.be/74mV19IGuis" target="_blank" rel="noopener">Regarder</a>
                             </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-details">
-                                <span class="contact-label">Téléphone</span>
-                                <a href="tel:+33695907713">06 95 90 77 13</a>
+                            <h4>Interview AS Béziers Football</h4>
+                            <p>Interview exclusive du coach Hugo Munoz et du capitaine Quentin Gau de l'AS Béziers Football, à la veille de l'ultime journée de Régional 1 face à Mende. Vidéo réalisée pour les réseaux sociaux du club.</p>
+                            <ul class="chips"><li>Vidéo</li><li>Animation</li><li>Montage</li></ul>
+                        </article>
+
+                        
+
+                        <article class="card">
+                            <a class="card__media card__media--video" href="https://youtu.be/Wc_8hTukW6M?si=tY8ue0yUDguWM8WI" target="_blank" rel="noopener" aria-label="Regarder : Retour en image sur le derby">
+                                <img src="assets/2.webp" alt="Retour en image sur le derby" loading="lazy">
+                                <span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span>
+                            </a>
+                            <div class="card__bar">
+                                <span class="card__label">Vidéo <b>02</b></span>
+                                <a class="pill" href="https://youtu.be/Wc_8hTukW6M?si=tY8ue0yUDguWM8WI" target="_blank" rel="noopener">Regarder</a>
                             </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-details">
-                                <span class="contact-label">Localisation</span>
-                                <span>Béziers, France</span>
+                            <h4>Retour en image sur le derby</h4>
+                            <p>Une vidéo qui permet de mettre en valeur mon association de supporters lors du match entre Béziers et Narbonne. Filmé par Owen Dorr et monté par moi-même.</p>
+                            <ul class="chips"><li>Vidéo</li><li>Animation</li><li>Montage</li></ul>
+                        </article>
+
+                        <article class="card">
+                            <a class="card__media card__media--video" href="https://youtu.be/gSCJfdFo06I" target="_blank" rel="noopener" aria-label="Regarder : Cabinet d'infirmière Jean-Rostand">
+                                <img src="assets/1.webp" alt="Cabinet d'infirmière Jean-Rostand" loading="lazy">
+                                <span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span>
+                            </a>
+                            <div class="card__bar">
+                                <span class="card__label">Vidéo <b>03</b></span>
+                                <a class="pill" href="https://youtu.be/gSCJfdFo06I" target="_blank" rel="noopener">Regarder</a>
                             </div>
-                        </div>
+                            <h4>Cabinet d'infirmière Jean-Rostand</h4>
+                            <p>Réalisation d'une vidéo dans le cadre du marathon 2025 à l'IUT de Béziers afin de promouvoir le cabinet d'infirmière Jean-Rostand.</p>
+                            <ul class="chips"><li>Vidéo</li><li>Animation</li><li>Montage</li></ul>
+                        </article>
+
+                        <article class="card">
+                            <a class="card__media card__media--video" href="https://youtu.be/ifz7W-RwX5c" target="_blank" rel="noopener" aria-label="Regarder : Nouveau projet, Média Biterrois">
+                                <img src="assets/maxresdefault.webp" alt="Nouveau projet, Média Biterrois" loading="lazy">
+                                <span class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></span>
+                            </a>
+                            <div class="card__bar">
+                                <span class="card__label">Vidéo <b>04</b></span>
+                                <a class="pill" href="https://youtu.be/ifz7W-RwX5c" target="_blank" rel="noopener">Regarder</a>
+                            </div>
+                            <h4>Nouveau projet, Média Biterrois</h4>
+                            <p>Média Biterrois est un média indépendant que j'ai créé en 2020 où je parle du sport biterrois.</p>
+                            <ul class="chips"><li>Vidéo</li><li>Archive</li><li>Animation</li><li>Montage</li></ul>
+                        </article>
+
+                        
                     </div>
                 </div>
-                <div class="contact-form">
-                        <form id="contactForm" action="send_mail.php" method="POST">
-                        <div class="form-group">
+
+                <!-- Photo -->
+                <div class="group" id="projects-photo" data-group="photo">
+                    <h3 class="group__title">Projets photo <span>AS Béziers Football</span></h3>
+                    <div class="gallery">
+                        <button type="button" class="gallery__item" data-lightbox="assets/P1.webp"><img src="assets/P1.webp" alt="AS Béziers Football, photo 1" width="1080" height="1350" loading="lazy"></button>
+                        <button type="button" class="gallery__item" data-lightbox="assets/P2.webp"><img src="assets/P2.webp" alt="AS Béziers Football, photo 2" width="1080" height="1350" loading="lazy"></button>
+                        <button type="button" class="gallery__item" data-lightbox="assets/P3.webp"><img src="assets/P3.webp" alt="AS Béziers Football, photo 3" width="1080" height="1350" loading="lazy"></button>
+                        <button type="button" class="gallery__item" data-lightbox="assets/P4.webp"><img src="assets/P4.webp" alt="AS Béziers Football, photo 4" width="1080" height="1350" loading="lazy"></button>
+                        <button type="button" class="gallery__item" data-lightbox="assets/P5.webp"><img src="assets/P5.webp" alt="AS Béziers Football, photo 5" width="1080" height="1350" loading="lazy"></button>
+                        <button type="button" class="gallery__item" data-lightbox="assets/P6.webp"><img src="assets/P6.webp" alt="AS Béziers Football, photo 6" width="1080" height="1350" loading="lazy"></button>
+                        <button type="button" class="gallery__item" data-lightbox="assets/P7.webp"><img src="assets/P7.webp" alt="AS Béziers Football, photo 7" width="1080" height="1350" loading="lazy"></button>
+                        <button type="button" class="gallery__item" data-lightbox="assets/P8.webp"><img src="assets/P8.webp" alt="AS Béziers Football, photo 8" width="1080" height="1350" loading="lazy"></button>
+                        <button type="button" class="gallery__item" data-lightbox="assets/P9.webp"><img src="assets/P9.webp" alt="AS Béziers Football, photo 9" width="1080" height="1350" loading="lazy"></button>
+                    </div>
+                </div>
+
+                <!-- Communication -->
+                <div class="group" id="projects-communication" data-group="com">
+                    <h3 class="group__title">Communication digitale</h3>
+                    <div class="cards cards--3">
+                        <article class="card">
+                            <button type="button" class="card__media card__media--square" data-lightbox="assets/affiche.webp"><img src="assets/affiche.webp" alt="Affiche du Plateau Élite U9 Football à 8" width="1080" height="1350" loading="lazy"></button>
+                            <div class="card__bar"><span class="card__label">Visuel <b>01</b></span><button type="button" class="pill" data-lightbox="assets/affiche.webp">Agrandir</button></div>
+                            <h4>Affiche du Plateau Élite U9</h4>
+                            <p>Affiche annonçant le Plateau Élite U9 Football à 8 de l'AS Béziers, organisé le dimanche 10 janvier 2027 au Stade de la Présidente, avec inscription gratuite et buvette sur place.</p>
+                            <ul class="chips"><li>Communication</li><li>Visuel</li></ul>
+                        </article>
+                        <article class="card">
+                            <button type="button" class="card__media card__media--square" data-lightbox="assets/match.webp"><img src="assets/match.webp" alt="Affiche de match U19 National de l'AS Béziers Football" width="1080" height="1350" loading="lazy"></button>
+                            <div class="card__bar"><span class="card__label">Visuel <b>02</b></span><button type="button" class="pill" data-lightbox="assets/match.webp">Agrandir</button></div>
+                            <h4>Affiche de match U19 National</h4>
+                            <p>Affiche de match pour la 14e journée de U19 National de l'AS Béziers Football, à domicile au Stade de la Présidente.</p>
+                            <ul class="chips"><li>Communication</li><li>Visuel</li></ul>
+                        </article>
+                        <article class="card">
+                            <button type="button" class="card__media card__media--square" data-lightbox="assets/noel.webp"><img src="assets/noel.webp" alt="Visuel de Noël de l'AS Béziers Football" width="1080" height="1350" loading="lazy"></button>
+                            <div class="card__bar"><span class="card__label">Visuel <b>03</b></span><button type="button" class="pill" data-lightbox="assets/noel.webp">Agrandir</button></div>
+                            <h4>Visuel de Noël</h4>
+                            <p>Invitation au goûter de Noël de l'AS Béziers pour ses jeunes joueurs et joueuses, le mercredi 16 décembre au salon du Stade Raoul-Barrière.</p>
+                            <ul class="chips"><li>Communication</li><li>Visuel</li></ul>
+                        </article>
+                        <article class="card">
+                            <button type="button" class="card__media card__media--square" data-lightbox="assets/logo_média_1.webp"><img src="assets/logo_média_1.webp" alt="Identité graphique de Média Biterrois" loading="lazy"></button>
+                            <div class="card__bar"><span class="card__label">Visuel <b>04</b></span><button type="button" class="pill" data-lightbox="assets/logo_média_1.webp">Agrandir</button></div>
+                            <h4>Identité graphique pour mon média indépendant, Média Biterrois</h4>
+                            <p>Média Biterrois est un média indépendant que j'ai créé en 2020 où je parle du sport biterrois.</p>
+                            <ul class="chips"><li>Communication</li><li>Visuel</li><li>Photo</li></ul>
+                        </article>
+                        <article class="card">
+                            <button type="button" class="card__media card__media--square" data-lightbox="assets/logo.webp"><img src="assets/logo.webp" alt="Identité graphique du tournoi féminin de l'AS Béziers Football" loading="lazy"></button>
+                            <div class="card__bar"><span class="card__label">Visuel <b>05</b></span><button type="button" class="pill" data-lightbox="assets/logo.webp">Agrandir</button></div>
+                            <h4>Identité graphique pour le tournoi féminin de l'AS Béziers Football</h4>
+                            <p>J'ai conçu l'identité graphique du Tournoi de l'Ascension féminin organisé par l'AS Béziers Football, en m'appuyant sur les couleurs et les symboles emblématiques de l'événement.</p>
+                            <ul class="chips"><li>Communication</li><li>Visuel</li><li>Photo</li></ul>
+                        </article>
+                        <article class="card">
+                            <button type="button" class="card__media card__media--square" data-lightbox="assets/chien.webp"><img src="assets/chien.webp" alt="Projet de morphing" loading="lazy"></button>
+                            <div class="card__bar"><span class="card__label">Visuel <b>06</b></span><button type="button" class="pill" data-lightbox="assets/chien.webp">Agrandir</button></div>
+                            <h4>Projet de Morphing</h4>
+                            <p>Dans le cadre du premier projet dans la matière R1.08 Production Graphique, en BUT MMI à Béziers. Nous devions réaliser un morphing avec des animaux.</p>
+                            <ul class="chips"><li>Communication</li><li>Visuel</li><li>Photo</li><li>Morphing</li></ul>
+                        </article>
+                        
+                        <article class="card">
+                            <button type="button" class="card__media card__media--square" data-lightbox="assets/ASBH.webp"><img src="assets/ASBH.webp" alt="Affiche vectorisée" loading="lazy"></button>
+                            <div class="card__bar"><span class="card__label">Visuel <b>07</b></span><button type="button" class="pill" data-lightbox="assets/ASBH.webp">Agrandir</button></div>
+                            <h4>Affiche vectorisée</h4>
+                            <p>Affiche créée dans le cadre d'un projet dans la matière R1.09, Culture Artistique. La consigne était de concevoir une affiche vectorisée basée sur des photos de la ville de Béziers, en suivant une direction artistique.</p>
+                            <ul class="chips"><li>Communication</li><li>Visuel</li><li>Photo</li></ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== DOCUMENTS ========== -->
+        <section id="documents" class="section">
+            <div class="container">
+                <h2 class="section-title">Documents</h2>
+                <div class="doc">
+                    <div>
+                        <h3>CV Thomas Roland 2025</h3>
+                        <p>Mon parcours, mes compétences et mes expériences en un seul fichier PDF.</p>
+                    </div>
+                    <a class="btn" href="assets/cv_thomas_roland_2025.pdf" download>
+                        <span>Télécharger le CV</span>
+                        <span class="btn__icon"><svg aria-hidden="true"><use href="#i-download"/></svg></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== BANDEAU D'APPEL ========== -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta__box">
+                    <img class="cta__img" src="assets/aa.webp" alt="" loading="lazy" onerror="this.remove()">
+                    <div class="cta__content">
+                        <h2>Prêt à donner vie à vos idées ?</h2>
+                        <p>Créons ensemble quelque chose d'exceptionnel.</p>
+                        <a class="btn" href="#contact">
+                            <span>Créons ensemble</span>
+                            <span class="btn__icon"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact__grid">
+                    <div class="contact__info">
+                        <h3>Discutons de votre projet créatif</h3>
+                        <p>Prêt à donner vie à vos idées ? Contactez-moi pour échanger sur votre projet et créer ensemble quelque chose d'exceptionnel.</p>
+                        <dl class="contact__list">
+                            <div>
+                                <dt>Email</dt>
+                                <dd><a href="mailto:thomasroland1233@gmail.com">thomasroland1233@gmail.com</a></dd>
+                            </div>
+                            <div>
+                                <dt>Téléphone</dt>
+                                <dd><a href="tel:+33695907713">06 95 90 77 13</a></dd>
+                            </div>
+                            <div>
+                                <dt>Localisation</dt>
+                                <dd>Béziers, France</dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <form class="form" id="contactForm" action="send_mail.php" method="POST" novalidate>
+                        <div class="field">
                             <label for="name">Nom *</label>
-                            <input type="text" id="name" name="name" required>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
                         </div>
-                        <div class="form-group">
+                        <div class="field">
                             <label for="email">Email *</label>
-                            <input type="email" id="email" name="email" required>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
                         </div>
-                        <div class="form-group">
+                        <div class="field">
                             <label for="subject">Sujet</label>
                             <input type="text" id="subject" name="subject">
                         </div>
-                        <div class="form-group">
+                        <div class="field">
                             <label for="message">Message *</label>
                             <textarea id="message" name="message" rows="5" required></textarea>
                         </div>
-                        <button type="submit" class="submit-btn">Envoyer le message</button>
+                        <button type="submit" class="btn">
+                            <span>Envoyer le message</span>
+                            <span class="btn__icon"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                        </button>
+                        <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
                     </form>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <footer>
+    <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-info">
-                    <div class="logo">T-R PRO</div>
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a class="logo" href="#home" aria-label="T-R PRO – haut de page">
+                        <span>T-R PRO</span>
+                    </a>
                     <p>Créateur de contenus visuels passionné, transformant vos idées en expériences mémorables.</p>
                 </div>
-
-                
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Navigation</h4>
-                        <ul>
-                            <li><a href="#skills">Services</a></li>
-                            <li><a href="#projects">Projets vidéo</a></li>
-                            <li><a href="#projects-photo">Projets photo</a></li>
-                            <li><a href="#projects-communication">Communication digitale</a></li>
-                            <li><a href="#documents">Documents</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Réseaux sociaux</h4>
-                        <div class="social-links">
-                            <a href="https://www.instagram.com/thomas.rld34/" target="_blank" rel="noopener" aria-label="Instagram">
-                                Instagram
-                            </a>
-                            <a href="https://www.facebook.com/amir.blla/" target="_blank" rel="noopener" aria-label="Facebook">
-                                Facebook
-                            </a>
-                            <a href="https://www.linkedin.com/in/thomas-roland-9996032b6/" target="_blank" rel="noopener" aria-label="LinkedIn">
-                                LinkedIn
-                            </a>
-                        </div>
-                    </div>
-                </div>
+                <nav class="footer__col" aria-label="Pied de page">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#skills">Services</a></li>
+                        <li><a href="#projects-video" data-goto-filter="video">Projets vidéo</a></li>
+                        <li><a href="#projects-photo" data-goto-filter="photo">Projets photo</a></li>
+                        <li><a href="#projects-communication" data-goto-filter="com">Communication digitale</a></li>
+                        <li><a href="#documents">Documents</a></li>
+                    </ul>
+                </nav>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Portfolio - Thomas Roland. Tous droits réservés.</p>
+            <div class="footer__bottom">
+                <p class="footer__made">Conçu avec <svg aria-hidden="true"><use href="#i-heart"/></svg> par <strong>Thomas Roland</strong></p>
+                <div class="socials">
+                    <a href="https://www.instagram.com/thomas.rld34/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a>
+                    <a href="https://www.facebook.com/amir.blla/" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a>
+                    <a href="https://www.linkedin.com/in/thomas-roland-9996032b6/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+                </div>
+                <p class="footer__copy">&copy; 2026 Portfolio – Thomas Roland. Tous droits réservés.</p>
             </div>
         </div>
     </footer>
 
-<div id="lightbox" class="lightbox">
-    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
-    <div class="lightbox-content">
-        <img id="lightbox-img" src="" alt="Image en plein écran">
+    <!-- Visionneuse d'images -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image en plein écran" hidden>
+        <button class="lightbox__btn lightbox__close" type="button" aria-label="Fermer">&times;</button>
+        <button class="lightbox__btn lightbox__prev" type="button" aria-label="Image précédente">&#8249;</button>
+        <img id="lightbox-img" src="" alt="">
+        <button class="lightbox__btn lightbox__next" type="button" aria-label="Image suivante">&#8250;</button>
     </div>
-</div>
 
-
-    <button id="scrollTop" class="scroll-top" onclick="scrollToTop()">
-        <span>↑</span>
+    <button id="scrollTop" class="scroll-top" type="button" aria-label="Retour en haut">
+        <svg aria-hidden="true" style="transform:rotate(-90deg)"><use href="#i-arrow"/></svg>
     </button>
 
     <script src="index.js"></script>
